@@ -1,0 +1,27 @@
+field,meaning,unit_or_type
+rownames,Row number added by the CSV archive,index
+origin,Weather station,EWR / JFK / LGA
+year,Local year,year
+month,Local month,1 to 12
+day,Local day of month,1 to 31
+hour,Local hour,0 to 23
+temp,Air temperature,deg F
+dewp,Dew point,deg F
+humid,Relative humidity,percent
+wind_dir,Wind direction,degrees
+wind_speed,Reported wind speed,mph
+wind_gust,Reported gust speed,mph
+precip,Hourly precipitation,inches
+pressure,Sea level pressure,millibars
+visib,Horizontal visibility,miles
+time_hour,Timestamp in the CSV,UTC
+date,Local date from year month and day,date
+utc,Parsed time_hour,UTC
+morning,Mean wind across the three stations at 08:00,mph
+afternoon,Mean wind across the three stations at 15:00,mph
+gap,Afternoon minus morning mean wind,mph
+previous,Previous wind reading at the same station,mph
+next,Next wind reading at the same station,mph
+other_mean,Mean wind at other stations at the same UTC hour,mph
+review,Initial outlier assessment,category
+action,Final decision on a flagged speed,category
